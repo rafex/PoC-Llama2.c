@@ -1,4 +1,4 @@
-# llama2.c
+# PoC-Llama2.c
 
 Proyecto local para compilar y administrar [karpathy/llama2.c](https://github.com/karpathy/llama2.c). El código upstream se conserva en `build/llama2.c` y este repositorio provee tareas de actualización, compilación e instalación versionada.
 
