@@ -1,0 +1,5 @@
+build/llama2.c/
+build-out/
+*.bin
+run
+runq
